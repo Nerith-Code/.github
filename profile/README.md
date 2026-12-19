@@ -12,11 +12,11 @@ practical tools and experiences.
 
 ## Our principles
 
--   **Quality over quantity** --- build things properly, not just
+-   **Quality over quantity** - build things properly, not just
     quickly.
--   **Keep learning** --- experiment, improve, and share what we
+-   **Keep learning** - experiment, improve, and share what we
     discover.
--   **Make it useful** --- prioritize clear design and real value.
+-   **Make it useful** - prioritize clear design and real value.
 
 ------------------------------------------------------------------------
 
